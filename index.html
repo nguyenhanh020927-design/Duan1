@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Mo phong dinh li gioi han trung tam">
+  <title>Mô phỏng Định lí Giới hạn Trung tâm (CLT)</title>
+  <style>
+    :root {
+      --bg: #f3f7fb;
+      --ink: #172033;
+      --primary: #0b5cad;
+      --card: #ffffff;
+      --radius: 18px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      color: var(--ink);
+      background: var(--bg);
+      line-height: 1.6;
+    }
+    .container { width: min(1120px, 92%); margin-inline: auto; }
+    .hero {
+      padding: 3.5rem 0 2.5rem;
+      color: white;
+      background: linear-gradient(135deg, #083b70, #0b79d0);
+    }
+    .hero h1 { margin: 0.25rem 0; font-size: clamp(2rem, 6vw, 4rem); }
+    .eyebrow { font-weight: 800; letter-spacing: 0.12em; margin: 0; }
+    .grid {
+      display: grid;
+      grid-template-columns: minmax(0, 2fr) minmax(240px, 1fr);
+      gap: 1.25rem;
+      padding-block: 1.5rem 3rem;
+      align-items: start;
+    }
+    .card {
+      background: var(--card);
+      border-radius: var(--radius);
+      padding: 1.25rem;
+      box-shadow: 0 12px 35px rgba(15, 42, 70, 0.10);
+    }
+    video {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 12px;
+      background: #000;
+    }
+    @media (max-width: 760px) {
+      .grid { grid-template-columns: 1fr; }
+      .hero { padding-top: 2.5rem; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <p class="eyebrow">LẬP TRÌNH PYTHON NÂNG CAO</p>
+      <h1>Định lí Giới hạn Trung tâm</h1>
+      <p>Quan sát phân phối của trung bình mẫu khi kích thước mẫu n tăng dần.</p>
+    </div>
+  </header>
+
+  <main class="container grid">
+    <section class="card video-card">
+      <h2>Video mô phỏng</h2>
+      <video controls playsinline preload="metadata"
+             aria-label="Video mo phong dinh li gioi han trung tam">
+        <source src="clt_simulation.mp4" type="video/mp4">
+        Trình duyệt của bạn không hỗ trợ video HTML5.
+      </video>
+    </section>
+
+    <aside class="card">
+      <h2>Cách quan sát</h2>
+      <ol>
+        <li>So sánh các kích thước mẫu <strong>n</strong>.</li>
+        <li>Quan sát histogram của trung bình mẫu.</li>
+        <li>Đánh giá xu hướng tiến về dạng chuông chuẩn <strong>N(0, 1)</strong>.</li>
+      </ol>
+    </aside>
+  </main>
+</body>
+</html>
